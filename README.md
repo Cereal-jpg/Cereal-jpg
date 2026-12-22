@@ -19,4 +19,4 @@ Data & ML engineer from Lima, Peru. I built ML models for crane productivity at 
 
 - Portfolio: https://cereal-jpg.github.io/
 - LinkedIn: www.linkedin.com/in/angel-cerdán-2a1091319
-- Email: angelcerdan1@hotmail.com
+- Email: angelcerdan1@gmail.com
